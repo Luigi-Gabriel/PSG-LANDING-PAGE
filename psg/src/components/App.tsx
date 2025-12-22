@@ -5,7 +5,7 @@ import Login from './Login';
 
 export default function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename="/PSG-LANDING-PAGE">
       <Routes>
         <Route path="/" element={<HomePsg />} />
         <Route path="/login" element={<Login />} />
